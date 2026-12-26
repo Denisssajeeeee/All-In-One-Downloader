@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AIO Downloader - All-in-One Social Media Downloader by DennCode" />
+  <title>AIO Downloader</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="bg-pattern"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">AIO</span>
+        <span class="logo-text">Downloader</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Side Menu -->
+  <div class="menu-overlay" id="menuOverlay"></div>
+  <nav class="side-menu" id="sideMenu">
+    <div class="side-menu-header">
+      <span>./menu</span>
+      <button class="close-menu" id="closeMenu" aria-label="Tutup">×</button>
+    </div>
+    <ul class="side-menu-list">
+      <li>
+        <a href="info/creator.html" target="_blank" rel="noopener">
+          <span class="path-prefix">./info/</span>creator
+        </a>
+      </li>
+      <li>
+        <a href="info/information.html" target="_blank" rel="noopener">
+          <span class="path-prefix">./info/</span>information
+        </a>
+      </li>
+      <li>
+        <a href="docs.html">
+          <span class="path-prefix">./info/</span>docs
+        </a>
+      </li>
+    </ul>
+    <div class="side-menu-footer">
+      <p>by <strong>DennCode</strong></p>
+    </div>
+  </nav>
+
+  <!-- Main -->
+  <main class="main">
+    <section class="hero">
+      <h1 class="hero-title">AIO Downloader</h1>
+      <p class="hero-sub">Unduh media dari berbagai platform dalam satu tempat</p>
+    </section>
+
+    <section class="card input-card">
+      <label for="urlInput" class="input-label">URL Media</label>
+      <div class="input-group">
+        <input
+          type="url"
+          id="urlInput"
+          placeholder="Tempel link TikTok, Instagram, YouTube, dll..."
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button id="downloadBtn" class="btn-primary">
+          <span class="btn-text">Unduh</span>
+          <span class="btn-loader" hidden></span>
+        </button>
+      </div>
+      <p class="input-hint">Dukung TikTok, Instagram, YouTube, Facebook, Twitter/X, dan lainnya</p>
+    </section>
+
+    <!-- Result Area -->
+    <section class="result-area" id="resultArea" hidden>
+      <div class="card result-card">
+        <div class="result-header">
+          <img id="resultThumb" class="result-thumb" alt="Thumbnail" />
+          <div class="result-meta">
+            <h2 id="resultTitle" class="result-title">—</h2>
+            <span id="resultSource" class="result-source">—</span>
+          </div>
+        </div>
+        <div class="medias-list" id="mediasList"></div>
+      </div>
+    </section>
+
+    <!-- Error -->
+    <section class="error-area" id="errorArea" hidden>
+      <div class="card error-card">
+        <p id="errorMessage">Terjadi kesalahan</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Dibuat oleh <a href="https://denncode.vercel.app/" target="_blank" rel="noopener">DennCode</a></p>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

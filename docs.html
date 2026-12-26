@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dokumentasi AIO Downloader by DennCode" />
+  <title>Docs — AIO Downloader</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="bg-pattern"></div>
+
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">AIO</span>
+        <span class="logo-text">Downloader</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="menu-overlay" id="menuOverlay"></div>
+  <nav class="side-menu" id="sideMenu">
+    <div class="side-menu-header">
+      <span>./menu</span>
+      <button class="close-menu" id="closeMenu" aria-label="Tutup">×</button>
+    </div>
+    <ul class="side-menu-list">
+      <li>
+        <a href="info/creator.html" target="_blank" rel="noopener">
+          <span class="path-prefix">./info/</span>creator
+        </a>
+      </li>
+      <li>
+        <a href="info/information.html" target="_blank" rel="noopener">
+          <span class="path-prefix">./info/</span>information
+        </a>
+      </li>
+      <li>
+        <a href="docs.html">
+          <span class="path-prefix">./info/</span>docs
+        </a>
+      </li>
+    </ul>
+    <div class="side-menu-footer">
+      <p>by <strong>DennCode</strong></p>
+    </div>
+  </nav>
+
+  <main class="main">
+    <div class="docs-content card">
+      <a href="index.html" class="back-link">← Kembali ke Downloader</a>
+
+      <h1>Dokumentasi</h1>
+      <p class="docs-sub">Panduan lengkap penggunaan AIO Downloader</p>
+
+      <section class="docs-section">
+        <h2>Tentang</h2>
+        <p>
+          <strong>AIO Downloader</strong> adalah website all-in-one untuk mengunduh media
+          dari berbagai platform sosial media hanya dengan menempelkan URL.
+        </p>
+        <p>
+          Website ini memanfaatkan API publik gratis untuk memproses link dan
+          menampilkan opsi unduhan (video, audio, gambar) tanpa watermark bila tersedia.
+        </p>
+      </section>
+
+      <section class="docs-section">
+        <h2>Pembuat</h2>
+        <p>
+          Dibuat oleh <strong>DennCode</strong>.
+        </p>
+        <ul>
+          <li>Website: <a href="https://denncode.vercel.app/" target="_blank" rel="noopener">denncode.vercel.app</a></li>
+          <li>Channel Info: <a href="https://whatsapp.com/channel/0029Vb8gmt1HwXbFTbXXY43y" target="_blank" rel="noopener">WhatsApp Channel</a></li>
+        </ul>
+      </section>
+
+      <section class="docs-section">
+        <h2>Cara Penggunaan</h2>
+        <ol style="padding-left: 20px; color: var(--text-muted);">
+          <li style="margin-bottom: 8px;">Buka halaman utama AIO Downloader.</li>
+          <li style="margin-bottom: 8px;">Salin link media dari TikTok, Instagram, YouTube, Facebook, Twitter/X, atau platform lain yang didukung.</li>
+          <li style="margin-bottom: 8px;">Tempel URL ke kolom input.</li>
+          <li style="margin-bottom: 8px;">Klik tombol <strong>Unduh</strong>.</li>
+          <li style="margin-bottom: 8px;">Tunggu proses selesai. Hasil akan menampilkan thumbnail, judul, dan daftar opsi unduhan.</li>
+          <li style="margin-bottom: 8px;">Pilih kualitas/format yang diinginkan lalu klik <strong>Unduh</strong> pada item tersebut.</li>
+        </ol>
+      </section>
+
+      <section class="docs-section">
+        <h2>Platform yang Didukung</h2>
+        <p>Umumnya mendukung (tergantung ketersediaan API):</p>
+        <ul>
+          <li>TikTok</li>
+          <li>Instagram (Reels, Post, Stories)</li>
+          <li>YouTube</li>
+          <li>Facebook</li>
+          <li>Twitter / X</li>
+          <li>Dan platform lain yang dikenali oleh API backend</li>
+        </ul>
+        <p>Hasil terbaik biasanya dari TikTok dan Instagram.</p>
+      </section>
+
+      <section class="docs-section">
+        <h2>API yang Digunakan</h2>
+        <p>Website ini menggunakan beberapa endpoint publik sebagai fallback:</p>
+        <ul>
+          <li><code>/download/aio</code></li>
+          <li><code>/download/aio2</code></li>
+          <li><code>/download/aio-omdwon</code></li>
+        </ul>
+        <p>Base URL: <code>https://apiii-xrina.my.id</code></p>
+        <p>Contoh request:</p>
+        <pre><code>GET https://apiii-xrina.my.id/download/aio?url=https://vt.tiktok.com/xxxxx/</code></pre>
+        <p>
+          Sistem akan mencoba endpoint secara berurutan. Jika satu gagal, otomatis
+          mencoba endpoint berikutnya.
+        </p>
+      </section>
+
+      <section class="docs-section">
+        <h2>Catatan Penting</h2>
+        <ul>
+          <li>Pastikan URL diawali <code>http://</code> atau <code>https://</code>.</li>
+          <li>Beberapa link privat atau restricted mungkin tidak bisa diproses.</li>
+          <li>Kecepatan dan ketersediaan bergantung pada status API pihak ketiga.</li>
+          <li>Gunakan hasil unduhan secara bertanggung jawab dan sesuai ketentuan platform asal.</li>
+          <li>Website ini tidak menyimpan data pengguna atau file yang diunduh.</li>
+        </ul>
+      </section>
+
+      <section class="docs-section">
+        <h2>Deploy di Vercel</h2>
+        <p>Proyek ini merupakan static site (HTML + CSS + JS). Cara deploy:</p>
+        <ol style="padding-left: 20px; color: var(--text-muted);">
+          <li style="margin-bottom: 8px;">Upload folder proyek ke GitHub repository.</li>
+          <li style="margin-bottom: 8px;">Buka <a href="https://vercel.com" target="_blank" rel="noopener">vercel.com</a> dan import repository tersebut.</li>
+          <li style="margin-bottom: 8px;">Biarkan pengaturan default (Framework Preset: Other / static).</li>
+          <li style="margin-bottom: 8px;">Deploy. Domain akan langsung tersedia.</li>
+        </ol>
+        <p>Atau drag-and-drop folder langsung di dashboard Vercel.</p>
+      </section>
+
+      <section class="docs-section">
+        <h2>Struktur File</h2>
+        <pre><code>aio-downloader/
+├── index.html      → Halaman utama downloader
+├── docs.html       → Dokumentasi lengkap
+├── style.css       → Stylesheet
+├── app.js          → Logika unduhan & menu
+└── info/           → (opsional, referensi menu)</code></pre>
+      </section>
+
+      <section class="docs-section">
+        <h2>Kontak & Info</h2>
+        <p>
+          Untuk update, info, atau pertanyaan, kunjungi channel WhatsApp atau
+          website creator di atas.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Dibuat oleh <a href="https://denncode.vercel.app/" target="_blank" rel="noopener">DennCode</a></p>
+  </footer>
+
+  <script>
+    // Menu only (reuse logic without full app.js)
+    const hamburger = document.getElementById("hamburger");
+    const sideMenu = document.getElementById("sideMenu");
+    const menuOverlay = document.getElementById("menuOverlay");
+    const closeMenu = document.getElementById("closeMenu");
+
+    function openMenu() {
+      sideMenu.classList.add("open");
+      menuOverlay.classList.add("open");
+      hamburger.classList.add("active");
+      document.body.style.overflow = "hidden";
+    }
+    function closeMenuFn() {
+      sideMenu.classList.remove("open");
+      menuOverlay.classList.remove("open");
+      hamburger.classList.remove("active");
+      document.body.style.overflow = "";
+    }
+    hamburger?.addEventListener("click", () => {
+      sideMenu.classList.contains("open") ? closeMenuFn() : openMenu();
+    });
+    closeMenu?.addEventListener("click", closeMenuFn);
+    menuOverlay?.addEventListener("click", closeMenuFn);
+  </script>
+</body>
+</html>
